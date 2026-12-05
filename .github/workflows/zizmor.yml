@@ -36,7 +36,7 @@ jobs:
         env:
           ZIZMOR_OFFLINE: "true"
         with:
-          version: 1.31.1
+          version: 1.33.1
           inputs: .github
           min-severity: high
           online-audits: false
