@@ -6,8 +6,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kidentify/agekey-sdk.git",
-    "directory": "agekey-sdk"
+    "url": "git+https://github.com/kidentify/agekey-sdk.git"
   },
   "homepage": "https://docs.agekey.org/",
   "bugs": {
